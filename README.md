@@ -28,6 +28,9 @@ short_description: This Project will teach anyone Binary Search with a Frog!
 
 ![image](https://cdn-uploads.huggingface.co/production/uploads/692df35f3049db0865ce0eb3/UUMg2m1Zgo4_SXFbqI-v3.png)
 
+IF the target is not found the following displays after the frog drowns
+
+<img width="1029" height="752" alt="image" src="https://github.com/user-attachments/assets/be4465ec-9242-4484-9de4-6dca8220904b" />
 
 ##Problem Breakdown & Computational Thinking
 
